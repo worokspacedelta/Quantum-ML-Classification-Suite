@@ -1,0 +1,2 @@
+[console_scripts]
+qml-suite = qml_suite.cli:main

@@ -1,0 +1,195 @@
+{
+  "project": "Quantum Machine Learning Classifier (VQC & Quantum Kernel SVM)",
+  "dataset": "wine",
+  "n_train": 97,
+  "n_test": 33,
+  "n_features": 4,
+  "random_state": 42,
+  "models": {
+    "Linear SVM": {
+      "accuracy": 0.9393939393939394,
+      "precision_macro": 0.9411764705882353,
+      "recall_macro": 0.9444444444444444,
+      "f1_macro": 0.9393382352941176,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.9411764705882353,
+          "support": 18.0
+        },
+        "accuracy": 0.9393939393939394,
+        "macro avg": {
+          "precision": 0.9411764705882353,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9393382352941176,
+          "support": 33.0
+        },
+        "weighted avg": {
+          "precision": 0.946524064171123,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9395053475935828,
+          "support": 33.0
+        }
+      },
+      "train_seconds": 0.00045550000004368485,
+      "predict_seconds": 6.97079999554262e-05
+    },
+    "RBF SVM": {
+      "accuracy": 0.9696969696969697,
+      "precision_macro": 0.96875,
+      "recall_macro": 0.9722222222222222,
+      "f1_macro": 0.9695852534562213,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          17
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9714285714285714,
+          "support": 18.0
+        },
+        "accuracy": 0.9696969696969697,
+        "macro avg": {
+          "precision": 0.96875,
+          "recall": 0.9722222222222222,
+          "f1-score": 0.9695852534562213,
+          "support": 33.0
+        },
+        "weighted avg": {
+          "precision": 0.9715909090909091,
+          "recall": 0.9696969696969697,
+          "f1-score": 0.9697528278173437,
+          "support": 33.0
+        }
+      },
+      "train_seconds": 0.0003135000001748267,
+      "predict_seconds": 8.583399994677166e-05
+    },
+    "QSVC": {
+      "accuracy": 0.8484848484848485,
+      "precision_macro": 0.849624060150376,
+      "recall_macro": 0.8444444444444444,
+      "f1_macro": 0.8462255358807083,
+      "confusion_matrix": [
+        [
+          12,
+          3
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8571428571428571,
+          "recall": 0.8,
+          "f1-score": 0.8275862068965517,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.8421052631578947,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8648648648648649,
+          "support": 18.0
+        },
+        "accuracy": 0.8484848484848485,
+        "macro avg": {
+          "precision": 0.849624060150376,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8462255358807083,
+          "support": 33.0
+        },
+        "weighted avg": {
+          "precision": 0.8489405331510594,
+          "recall": 0.8484848484848485,
+          "f1-score": 0.8479200203338134,
+          "support": 33.0
+        }
+      },
+      "train_seconds": 13.363740333999885,
+      "predict_seconds": 9.140620665999904
+    },
+    "VQC": {
+      "accuracy": 0.6060606060606061,
+      "precision_macro": 0.6047794117647058,
+      "recall_macro": 0.6055555555555556,
+      "f1_macro": 0.6046082949308755,
+      "confusion_matrix": [
+        [
+          9,
+          6
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.5625,
+          "recall": 0.6,
+          "f1-score": 0.5806451612903226,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.6470588235294118,
+          "recall": 0.6111111111111112,
+          "f1-score": 0.6285714285714286,
+          "support": 18.0
+        },
+        "accuracy": 0.6060606060606061,
+        "macro avg": {
+          "precision": 0.6047794117647058,
+          "recall": 0.6055555555555556,
+          "f1-score": 0.6046082949308755,
+          "support": 33.0
+        },
+        "weighted avg": {
+          "precision": 0.6086229946524064,
+          "recall": 0.6060606060606061,
+          "f1-score": 0.6067867616254713,
+          "support": 33.0
+        }
+      },
+      "train_seconds": 23.806159292000302,
+      "predict_seconds": 0.05452495800000179
+    }
+  },
+  "notes": [
+    "All values in this file are generated by this local run.",
+    "No handbook reference accuracy has been copied into the results.",
+    "Simulation results do not establish quantum advantage."
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "project": "Quantum Machine Learning Classifier (VQC & Quantum Kernel SVM)",
+  "dataset": "moons",
+  "n_train": 90,
+  "n_test": 30,
+  "n_features": 2,
+  "random_state": 42,
+  "models": {
+    "Linear SVM": {
+      "accuracy": 0.9333333333333333,
+      "precision_macro": 0.9411764705882353,
+      "recall_macro": 0.9333333333333333,
+      "f1_macro": 0.9330357142857143,
+      "confusion_matrix": [
+        [
+          13,
+          2
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9411764705882353,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9330357142857143,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9411764705882353,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9330357142857143,
+          "support": 30.0
+        }
+      },
+      "train_seconds": 0.00039487499998358544,
+      "predict_seconds": 7.208299984995392e-05
+    },
+    "RBF SVM": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        }
+      },
+      "train_seconds": 0.0003114169999207661,
+      "predict_seconds": 8.499999967170879e-05
+    },
+    "QSVC": {
+      "accuracy": 0.8,
+      "precision_macro": 0.8054298642533937,
+      "recall_macro": 0.8,
+      "f1_macro": 0.7991071428571428,
+      "confusion_matrix": [
+        [
+          11,
+          4
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8461538461538461,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.7857142857142857,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.7647058823529411,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8125,
+          "support": 15.0
+        },
+        "accuracy": 0.8,
+        "macro avg": {
+          "precision": 0.8054298642533937,
+          "recall": 0.8,
+          "f1-score": 0.7991071428571428,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.8054298642533937,
+          "recall": 0.8,
+          "f1-score": 0.7991071428571428,
+          "support": 30.0
+        }
+      },
+      "train_seconds": 8.643431208000038,
+      "predict_seconds": 6.053513750000093
+    },
+    "VQC": {
+      "accuracy": 0.6,
+      "precision_macro": 0.6,
+      "recall_macro": 0.6,
+      "f1_macro": 0.6,
+      "confusion_matrix": [
+        [
+          9,
+          6
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 15.0
+        },
+        "accuracy": 0.6,
+        "macro avg": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 30.0
+        }
+      },
+      "train_seconds": 8.943635125000128,
+      "predict_seconds": 0.03492404200005694
+    },
+    "Noisy QSVC": {
+      "accuracy": 0.7333333333333333,
+      "precision_macro": 0.7511961722488039,
+      "recall_macro": 0.7333333333333334,
+      "f1_macro": 0.7285067873303167,
+      "confusion_matrix": [
+        [
+          9,
+          6
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8181818181818182,
+          "recall": 0.6,
+          "f1-score": 0.6923076923076923,
+          "support": 15.0
+        },
+        "1": {
+          "precision": 0.6842105263157895,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.7647058823529411,
+          "support": 15.0
+        },
+        "accuracy": 0.7333333333333333,
+        "macro avg": {
+          "precision": 0.7511961722488039,
+          "recall": 0.7333333333333334,
+          "f1-score": 0.7285067873303167,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.7511961722488039,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.7285067873303167,
+          "support": 30.0
+        }
+      }
+    }
+  },
+  "notes": [
+    "All values in this file are generated by this local run.",
+    "No handbook reference accuracy has been copied into the results.",
+    "Simulation results do not establish quantum advantage."
+  ],
+  "noise_experiment": {
+    "cx_depolarizing_probability": 0.015,
+    "readout_error_probability": 0.03,
+    "shots": 2048
+  }
+}

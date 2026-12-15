@@ -1,0 +1,14 @@
+numpy<3,>=1.26
+scipy>=1.11
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+qiskit<3,>=1.2
+qiskit-aer<1,>=0.15
+qiskit-machine-learning<1,>=0.8
+qiskit-algorithms<1,>=0.4
+
+[dev]
+pytest>=8
+ruff>=0.6
